@@ -1,1 +1,29 @@
-# DSA-Practice
+LeetCode DSA Solutions (C++)
+
+This repository contains my Data Structures and Algorithms (DSA) practice solutions from LeetCode, written in C++. Each solution includes the problem link, approach explanation, and time/space complexity analysis for quick revision.
+
+Folder Structure
+```text
+DSA-Practice/
+├── Arrays/
+│   ├── 0001_Two_Sum.cpp
+│   └── 0026_Remove_Duplicates_from_Sorted_Array.cpp
+└── README.md
+```
+Solved Problems
+
+
+Arrays
+
+
+#	Problem	Solution	Approach	Time	Space
+0001
+	Two Sum	C++	Brute Force	\(O(n^2)\)	\(O(1)\)
+0026
+	Remove Duplicates from Sorted Array	C++	Two Pointers (Optimal)	\(O(n)\)	\(O(1)\)
+
+
+Goals & Consistency
+
+• Solve DSA problems regularly topic by topic.
+• Document clean code with clear logic and complexity notes.
