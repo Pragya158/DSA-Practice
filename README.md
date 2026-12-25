@@ -15,12 +15,11 @@ Solved Problems
 
 Arrays
 
+| # | Problem | Solution | Approach | Time | Space |
+| - | ------- | -------- | -------- | ---- | ----- |
+| 0001 | [Two Sum](https://leetcode.com) | [C++](./Arrays/0001_Two_Sum.cpp) | Brute Force | O(n^2) | O(1) |
+| 0026 | [Remove Duplicates from Sorted Array](https://leetcode.com) | [C++](./Arrays/0026_Remove_Duplicates_from_Sorted_Array.cpp) | Two Pointers | O(n) | O(1) |
 
-#	Problem	Solution	Approach	Time	Space
-0001
-	Two Sum	C++	Brute Force	\(O(n^2)\)	\(O(1)\)
-0026
-	Remove Duplicates from Sorted Array	C++	Two Pointers (Optimal)	\(O(n)\)	\(O(1)\)
 
 
 Goals & Consistency
