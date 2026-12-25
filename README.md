@@ -17,8 +17,8 @@ Arrays
 
 | # | Problem | Solution | Approach | Time | Space |
 | - | ------- | -------- | -------- | ---- | ----- |
-| 0001 | [Two Sum](https://leetcode.com) | [C++](./Arrays/0001_Two_Sum.cpp) | Brute Force | O(n^2) | O(1) |
-| 0026 | [Remove Duplicates from Sorted Array](https://leetcode.com) | [C++](./Arrays/0026_Remove_Duplicates_from_Sorted_Array.cpp) | Two Pointers | O(n) | O(1) |
+| 0001 | [Two Sum]( Link : https://leetcode.com/problems/two-sum/) | [C++](./Arrays/0001_Two_Sum.cpp) | Brute Force | O(n^2) | O(1) |
+| 0026 | [Remove Duplicates from Sorted Array](https://Link: https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [C++](./Arrays/0026_Remove_Duplicates_from_Sorted_Array.cpp) | Two Pointers | O(n) | O(1) |
 
 
 
