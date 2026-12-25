@@ -1,7 +1,7 @@
 /*
 Problem: 26. Remove Duplicates from Sorted Array
 
-Link: https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/?envType=problem-list-v2&envId=array
+Link: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
 
 Question: Given an integer array nums sorted in non-decreasing order, remove the duplicates in-place such that each unique element appears only once, and return the number of unique elements.
 
